@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-Healing Automation Monitoring — DigiPrime Case Study</title>
+<meta name="description" content="A twice-daily health check that catches and fixes silently broken scheduled automations.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://digiprime.ai/case-studies/self-healing-monitoring/">
+
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DigiPrime">
+<meta property="og:url" content="https://digiprime.ai/case-studies/self-healing-monitoring/">
+<meta property="og:title" content="Self-Healing Automation Monitoring — DigiPrime Case Study">
+<meta property="og:description" content="A twice-daily health check that catches and fixes silently broken scheduled automations.">
+<meta property="og:image" content="https://digiprime.ai/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Self-Healing Automation Monitoring — DigiPrime Case Study">
+<meta name="twitter:description" content="A twice-daily health check that catches and fixes silently broken scheduled automations.">
+<meta name="twitter:image" content="https://digiprime.ai/assets/og-image.png">
+
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Self-Healing Automation Monitoring",
+  "description": "A twice-daily health check that catches and fixes silently broken scheduled automations.",
+  "url": "https://digiprime.ai/case-studies/self-healing-monitoring/",
+  "author": {
+    "@type": "Person",
+    "name": "Eric Bagnes"
+  },
+  "isPartOf": {
+    "@type": "ItemList",
+    "name": "DigiPrime Case Studies",
+    "url": "https://digiprime.ai/case-studies/"
+  }
+}
+</script>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="logo" href="/"><span class="logo-mark"></span>DIGIPRIME</a>
+    <ul class="links nav-mobile-links" id="nav-links">
+      <li><a href="/#approach">Approach</a></li>
+      <li><a href="/#proof">Proof of work</a></li>
+      <li><a href="/case-studies/">Case Studies</a></li>
+      <li><a href="/#fit">Who it's for</a></li>
+      <li><a href="/#engage">Engagement</a></li>
+      <li class="nav-mobile-cta"><button type="button" class="cta-btn" data-lead-form="open">Start a conversation</button></li>
+    </ul>
+    <button type="button" class="cta-btn nav-cta-desktop" data-lead-form="open">Start a conversation</button>
+    <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+<main>
+  <section class="hero" style="border-top:none; padding-top: 76px; padding-bottom: 20px;">
+    <div class="hero-copy">
+      <a class="cs-back" href="/case-studies/">&larr; All case studies</a>
+      <div class="eyebrow" style="margin-top: 18px;">Live internal system &middot; Python, launchd</div>
+      <h1>Self-Healing<br>Automation Monitoring</h1>
+      <p class="sub">A twice-daily audit that catches a scheduled automation gone silent &mdash; a missing schedule, a dead process, a run that produced nothing &mdash; fixes what's mechanical on its own, and escalates what actually needs a human. Built after three automations in this same business went silently, invisibly dark.</p>
+      <div class="cs-badges">
+        <span class="fit-status">Verified live &mdash; running twice daily in production</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <div class="stage-tag">CASE STUDY<br><b>THE PROBLEM</b></div>
+      <h2>An automation can fail with zero symptoms.</h2>
+    </div>
+    <div class="section-body">
+      <blockquote class="cs-quote">A daily automation was fully built, tested, and working &mdash; except the final "actually install the schedule" step got skipped. Nothing crashed. Nothing errored. It just never ran, and nobody knew until a human noticed a message that should have arrived hadn't. That's the worst kind of failure: silent, and only discovered by the person it was supposed to save time for.</blockquote>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <div class="stage-tag">CASE STUDY<br><b>WHAT CHANGED</b></div>
+      <h2>From "someone notices it's missing" to "it fixes itself."</h2>
+    </div>
+    <div class="section-body">
+      <table class="fit-table">
+        <tr><td>No way to know a job silently never started</td><td>A registry of every scheduled automation, checked twice a day against what's actually installed.</td></tr>
+        <tr><td>A crashed always-on process looks fine from the outside</td><td>An explicit liveness check, not just "is it loaded" &mdash; a loaded-but-dead job gets caught.</td></tr>
+        <tr><td>A job that ran but produced nothing looked identical to success</td><td>Every scheduled job's actual output is checked against its expected fire time.</td></tr>
+        <tr><td>Fixing it meant a human noticing something was missing first</td><td>Structural problems &mdash; not installed, dead process, stale output &mdash; get fixed automatically, before anyone has to notice.</td></tr>
+        <tr><td>Risk of "fixing" a real problem the wrong way</td><td>Only mechanical fixes are automatic. Anything needing judgment or a credential only the owner controls gets escalated, never guessed at.</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <div class="stage-tag">CASE STUDY<br><b>THE STRUGGLE</b></div>
+      <h2>Building the fix found two more of the exact same bug.</h2>
+    </div>
+    <div class="section-body">
+      <p>The same day this was built, running its first real audit against the whole system immediately surfaced two more automations sitting in the identical broken state &mdash; fully built, install script sitting right there, never actually executed. Not a one-off mistake by one careless step; a structural gap that was quietly waiting to happen again, every time a new automation got built.</p>
+      <div class="cs-incident">
+        <span class="cs-incident-tag">Real incident</span>
+        <p>Three separate automations, built independently over different sessions, all failed the exact same way: working code, a working install script, and a final manual step that was easy to skip once and never revisit. None of the three threw an error. None of the three were "broken" in any way a test suite would catch &mdash; they were simply never turned on.</p>
+      </div>
+      <div class="cs-learning">A step that's easy to skip once and silently never revisited isn't a mistake worth a one-time fix &mdash; it's a structural gap worth a standing check. The fix wasn't "be more careful next time." It was building something that doesn't depend on anyone remembering.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <div class="stage-tag">CASE STUDY<br><b>HOW IT'S BUILT</b></div>
+      <h2>A registry, a boundary, and a rule against noise.</h2>
+    </div>
+    <div class="section-body">
+      <p>Every launchd-scheduled job in the system is registered once &mdash; its label, its install script, its trigger script, where its log lands. Twice a day (once before the day's jobs need to fire, once after, to catch anything that silently didn't run), the check walks that registry and asks three questions: is it installed, is it actually alive if it's supposed to be always-on, and did it produce fresh output by its expected time. Anything mechanical &mdash; not installed, a dead process, a missed run &mdash; gets fixed on the spot. Anything that needs judgment &mdash; an expired credential, a script that runs but throws, an out-of-credit API key &mdash; gets reported, never silently patched over or retried into a worse state.</p>
+      <div class="proof-note">Deliberately silent on an all-clear run &mdash; a daily "everything's fine" message would just be alert fatigue, the same failure mode this exists to prevent in the other direction. Verified live: a manually unloaded schedule gets reinstalled and reported within one pass; a killed always-on process gets a fresh PID within seconds.</div>
+    </div>
+  </section>
+
+  <section style="padding-bottom: 100px;">
+    <div class="contact-box">
+      <div>
+        <h2>Want this watching your own automations?</h2>
+        <p>Happy to walk through exactly what it would take to wire this into your stack.</p>
+      </div>
+      <button type="button" class="cta-btn" data-lead-form="open">Start a conversation</button>
+    </div>
+  </section>
+</main>
+<footer>
+  <span>&copy; 2026 DigiPrime &mdash; AI automation, engineered like infrastructure.</span>
+  <span><a href="mailto:eric.bagnes@gmail.com" style="color:inherit;">eric.bagnes@gmail.com</a></span>
+</footer>
+<script src="/assets/nav.js"></script>
+<script src="/assets/popup.js"></script>
+
+</body>
+</html>

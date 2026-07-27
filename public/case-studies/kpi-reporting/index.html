@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automated KPI Reporting — DigiPrime Case Study</title>
+<meta name="description" content="A zero-AI-in-the-calculation-path daily KPI snapshot pipeline that reports missing metrics as missing, never guessed.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://digiprime.ai/case-studies/kpi-reporting/">
+
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DigiPrime">
+<meta property="og:url" content="https://digiprime.ai/case-studies/kpi-reporting/">
+<meta property="og:title" content="Automated KPI Reporting — DigiPrime Case Study">
+<meta property="og:description" content="A zero-AI-in-the-calculation-path daily KPI snapshot pipeline that reports missing metrics as missing, never guessed.">
+<meta property="og:image" content="https://digiprime.ai/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Automated KPI Reporting — DigiPrime Case Study">
+<meta name="twitter:description" content="A zero-AI-in-the-calculation-path daily KPI snapshot pipeline that reports missing metrics as missing, never guessed.">
+<meta name="twitter:image" content="https://digiprime.ai/assets/og-image.png">
+
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Automated KPI Reporting",
+  "description": "A zero-AI-in-the-calculation-path daily KPI snapshot pipeline that reports missing metrics as missing, never guessed.",
+  "url": "https://digiprime.ai/case-studies/kpi-reporting/",
+  "author": {
+    "@type": "Person",
+    "name": "Eric Bagnes"
+  },
+  "isPartOf": {
+    "@type": "ItemList",
+    "name": "DigiPrime Case Studies",
+    "url": "https://digiprime.ai/case-studies/"
+  }
+}
+</script>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="logo" href="/"><span class="logo-mark"></span>DIGIPRIME</a>
+    <ul class="links nav-mobile-links" id="nav-links">
+      <li><a href="/#approach">Approach</a></li>
+      <li><a href="/#proof">Proof of work</a></li>
+      <li><a href="/case-studies/">Case Studies</a></li>
+      <li><a href="/#fit">Who it's for</a></li>
+      <li><a href="/#engage">Engagement</a></li>
+      <li class="nav-mobile-cta"><button type="button" class="cta-btn" data-lead-form="open">Start a conversation</button></li>
+    </ul>
+    <button type="button" class="cta-btn nav-cta-desktop" data-lead-form="open">Start a conversation</button>
+    <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+<main>
+  <section class="hero" style="border-top:none; padding-top: 76px; padding-bottom: 20px;">
+    <div class="hero-copy">
+      <a class="cs-back" href="/case-studies/">&larr; All case studies</a>
+      <div class="eyebrow" style="margin-top: 18px;">Live internal system &middot; Python, Google Sheets, Slack</div>
+      <h1>Automated<br>KPI Reporting</h1>
+      <p class="sub">A live small business gets an accurate morning KPI snapshot every weekday, with zero AI anywhere in the calculation path. A metric that isn't computable yet is reported as missing &mdash; never estimated, never guessed &mdash; because a wrong number reaching a real business decision is worse than no number at all.</p>
+      <div class="cs-badges">
+        <span class="fit-status">Verified live &mdash; posting every weekday morning</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <div class="stage-tag">CASE STUDY<br><b>THE PROBLEM</b></div>
+      <h2>A wrong number is worse than no number.</h2>
+    </div>
+    <div class="section-body">
+      <blockquote class="cs-quote">The business needed one honest morning KPI snapshot &mdash; but a number that's wrong is worse than no number at all, and a metric that isn't computable yet needs to say so, not get filled in with a plausible-looking guess. The fix: a single deterministic pipeline, with no AI anywhere in the calculation path, that reports what it can't compute as missing instead of estimating it.</blockquote>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <div class="stage-tag">CASE STUDY<br><b>WHAT CHANGED</b></div>
+      <h2>From "check the Sheet yourself" to a trustworthy daily number.</h2>
+    </div>
+    <div class="section-body">
+      <table class="fit-table">
+        <tr><td>No single source of truth each morning</td><td>One deterministic pipeline &mdash; Sheet, then KPI calculation, then snapshot, then a Slack post &mdash; the same steps every time.</td></tr>
+        <tr><td>Risk of an AI-estimated number reaching a real decision</td><td>Zero AI in the calculation path. Every figure is either genuinely computed or explicitly null.</td></tr>
+        <tr><td>Metrics that aren't tracked yet</td><td>Reported as missing, never guessed at and never silently dropped from the message.</td></tr>
+        <tr><td>Re-running the same day risked duplicate history</td><td>The snapshot step is idempotent per calendar date &mdash; safe to re-run without corrupting the trend history.</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <div class="stage-tag">CASE STUDY<br><b>THE STRUGGLE</b></div>
+      <h2>The boring architecture decision was the right one.</h2>
+    </div>
+    <div class="section-body">
+      <p>Cloud-based scheduling was the first option on the table &mdash; it's the more "impressive" answer, no machine has to stay on. It didn't survive contact with reality: a cloud-scheduled job can't reach local secrets and files without restructuring the whole project onto a hosted git repo and reworking how credentials are handled, a much bigger rework than the scheduling problem justified. Local scheduling was the honest choice instead &mdash; which came with its own real friction, not a clean win.</p>
+      <div class="cs-incident">
+        <span class="cs-incident-tag">Real incident</span>
+        <p>The locally scheduled script silently couldn't read its own files at first. The cause: macOS blocks background processes from touching anything under a user's Desktop folder unless the specific binary running the script is explicitly granted Full Disk Access &mdash; a protection most people only ever encounter through the GUI, not from a cron-style scheduled script. The fix was a one-time manual grant in System Settings, not a code change &mdash; the kind of environment-specific gotcha no amount of code review catches.</p>
+      </div>
+      <div class="cs-learning">Picking the boring, locally-constrained option (a machine that has to stay powered on) over the impressive-sounding one (cloud scheduling) was the honest call once it was clear the impressive option couldn't actually reach the data without a rework the problem didn't justify. The same honesty applies to what's still a known gap: KPI history currently lives in a local, disposable-by-convention file as a deliberate short-term stopgap, with a standing reminder to migrate it to durable storage once enough history has accumulated to be worth protecting.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <div class="stage-tag">CASE STUDY<br><b>HOW IT'S BUILT</b></div>
+      <h2>One script. No AI in the loop.</h2>
+    </div>
+    <div class="section-body">
+      <p>A single script pulls the source Sheet, computes every KPI it can from real, current data, appends a snapshot, and posts to the relevant Slack channels &mdash; the same sequence every weekday morning, no model call anywhere in that path. If the Sheet is unreachable, the pipeline surfaces a clear error rather than retrying silently or posting a stale number as if it were current.</p>
+      <div class="proof-note">Also honest about what it can't automate: the shared live dashboard link isn't refreshed by the cron job itself, because publishing it requires an active session &mdash; it updates on request ("refresh the dashboard"), not silently on a schedule. A smaller, deliberate gap rather than a hidden one.</div>
+    </div>
+  </section>
+
+  <section style="padding-bottom: 100px;">
+    <div class="contact-box">
+      <div>
+        <h2>Want a KPI pipeline you can actually trust?</h2>
+        <p>Happy to talk through what your own source-of-truth reporting would look like.</p>
+      </div>
+      <button type="button" class="cta-btn" data-lead-form="open">Start a conversation</button>
+    </div>
+  </section>
+</main>
+<footer>
+  <span>&copy; 2026 DigiPrime &mdash; AI automation, engineered like infrastructure.</span>
+  <span><a href="mailto:eric.bagnes@gmail.com" style="color:inherit;">eric.bagnes@gmail.com</a></span>
+</footer>
+<script src="/assets/nav.js"></script>
+<script src="/assets/popup.js"></script>
+
+</body>
+</html>
