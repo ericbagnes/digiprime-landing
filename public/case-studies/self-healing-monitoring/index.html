@@ -129,6 +129,18 @@
     </div>
   </section>
 
+  <section>
+    <div class="section-head">
+      <div class="stage-tag">CASE STUDY<br><b>THE FOLLOW-THROUGH</b></div>
+      <h2>Who watches the watcher?</h2>
+    </div>
+    <div class="section-body">
+      <p>Any monitoring system has one obvious blind spot: itself. This one ran on its own schedule with nothing checking that the schedule was still firing &mdash; if its own entry ever got silently removed, or it crashed before sending its report, that would fail exactly as silently as the original bug it exists to catch.</p>
+      <div class="cs-learning">Fixed with a second, deliberately independent check &mdash; not a line added to the system's own registry, since a self-check baked into the thing being watched can't fire if that thing has stopped running at all. It runs on its own schedule, confirms the primary monitor actually produced today's expected output, and escalates directly if not &mdash; same alert path as everything else, no new mechanism to trust.</div>
+      <div class="proof-note">Verified live the same day it was built: run against the real production log, correctly confirmed both of that day's expected runs had happened with no false alarm, then confirmed loaded and scheduled in the task scheduler itself.</div>
+    </div>
+  </section>
+
   <section style="padding-bottom: 100px;">
     <div class="contact-box">
       <div>
