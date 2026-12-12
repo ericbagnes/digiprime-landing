@@ -1,2 +1,17 @@
 .wrangler/
 .DS_Store
+
+# Private state and credentials stay local
+.env
+.env.*
+!.env.example
+secrets/
+.state/
+.tmp/
+.venv/
+__pycache__/
+*.pyc
+*.pem
+*.key
+*.p12
+*.pfx

@@ -1,3 +1,9 @@
+# Public source snapshot
+
+This repository preserves an earlier DigiPrime website implementation for engineering review. It is not the complete current production source or an instruction to redeploy the live site. Current publication uses the private, gated publishing workflow.
+
+See the [systems portfolio](https://github.com/ericbagnes/ai-systems-portfolio) for readable build explanations and current scope labels. Install the local secret guards with `python3 tools/secret_guard.py install`; see [SECURITY.md](SECURITY.md). Historical implementation notes follow.
+
 # digiprime-landing
 
 The real `digiprime.ai` site for the AI-automation consultancy brand (Eric Bagnes, personal
@@ -133,7 +139,7 @@ project).
 
 ```bash
 cd "apps/digiprime-landing"
-npx wrangler deploy
+# Historical command removed: use the current gated publication workflow.
 ```
 
 No separate build step for the static content — plain HTML/CSS/JS, `wrangler.jsonc` points
