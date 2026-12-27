@@ -92,7 +92,7 @@ the `lead-nurture` skill. Full pipeline (popup → Worker → HubSpot contact �
 contact (still sitting in HubSpot as of this writing, clearly labeled — safe to delete once
 confirmed, same as `hubspot_client.py --create-test-client`'s TEST records).
 
-The footer's `eric.bagnes@gmail.com` mailto link was left as-is (a low-key direct-contact option,
+The footer's `eric@digiprime.ai` mailto link was left as-is (a low-key direct-contact option,
 not a primary conversion CTA) — only the prominent `.cta-btn` buttons that showed the raw email
 were converted to popup triggers.
 
