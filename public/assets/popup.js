@@ -89,13 +89,13 @@
         } else {
           submitBtn.disabled = false;
           submitBtn.textContent = 'Send it';
-          showStatus('Something went wrong — email eric.bagnes@gmail.com directly instead.', 'error');
+          showStatus('Something went wrong — email eric@digiprime.ai directly instead.', 'error');
         }
       })
       .catch(function () {
         submitBtn.disabled = false;
         submitBtn.textContent = 'Send it';
-        showStatus('Something went wrong — email eric.bagnes@gmail.com directly instead.', 'error');
+        showStatus('Something went wrong — email eric@digiprime.ai directly instead.', 'error');
       });
   }
 
